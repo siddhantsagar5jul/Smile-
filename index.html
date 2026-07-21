@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For Someone 😊</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+
+    background:linear-gradient(180deg,#fff8fb,#f8fbff);
+    color:#333;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    padding:25px;
+
+}
+
+.container{
+
+    width:100%;
+    max-width:420px;
+
+}
+
+.card{
+
+    background:white;
+    border-radius:20px;
+    padding:25px;
+    margin-bottom:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+}
+
+h1{
+
+    text-align:center;
+    margin-bottom:15px;
+    font-size:30px;
+
+}
+
+h2{
+
+    margin-bottom:12px;
+    color:#444;
+
+}
+
+p{
+
+    line-height:1.7;
+    margin-bottom:10px;
+
+}
+
+button{
+
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:15px;
+    font-size:17px;
+    cursor:pointer;
+    background:#6C63FF;
+    color:white;
+    transition:.3s;
+
+}
+
+button:hover{
+
+    transform:scale(1.02);
+
+}
+
+.hidden{
+
+    display:none;
+
+}
+
+ul{
+
+    padding-left:20px;
+    line-height:2;
+
+}
+
+.footer{
+
+    text-align:center;
+    color:#666;
+    margin-bottom:30px;
+    font-size:14px;
+
+}
+
+.fade{
+
+    animation:fade .5s;
+
+}
+
+@keyframes fade{
+
+from{
+opacity:0;
+transform:translateY(10px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+.big{
+
+font-size:42px;
+text-align:center;
+margin:10px;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="card">
+
+<h1>Hi 😊</h1>
+
+<p>
+You told me...
+</p>
+
+<p style="text-align:center;font-weight:bold;">
+"Think, think and think!!"
+</p>
+
+<p>
+So... I actually did. 😄
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>💭 What I realised</h2>
+
+<ul>
+
+<li>I never want you to feel you're bothering me.</li>
+
+<li>I genuinely enjoy talking to you.</li>
+
+<li>If my actions made you feel otherwise, I want to do better.</li>
+
+<li>Sometimes I don't express things well... but that doesn't mean they aren't important to me.</li>
+
+</ul>
+
+</div>
+
+
+
+<div class="card">
+
+<h2>😁 Mission</h2>
+
+<p>
+
+Current objective:
+
+<b>Make you smile.</b>
+
+</p>
+
+<br>
+
+<button onclick="showSmile()">
+
+Tap Me 😌
+
+</button>
+
+<div id="smile" class="hidden fade">
+
+<div class="big">
+🌸
+</div>
+
+<p style="text-align:center;">
+
+Okay...
+
+Maybe one flower isn't enough. 😄
+
+</p>
+
+<p style="text-align:center;">
+
+But hopefully this little effort tells you one thing—
+
+</p>
+
+<p style="text-align:center;font-weight:bold;">
+
+You matter to me.
+
+</p>
+
+</div>
+
+</div>
+
+
+
+<div class="card">
+
+<h2>😂 Bonus</h2>
+
+<p>
+
+You said...
+
+</p>
+
+<p style="text-align:center;font-weight:bold;">
+
+"Like you think for Proposals."
+
+</p>
+
+<p>
+
+I think this assignment was even tougher. 😅
+
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h2>🎁 Final Button</h2>
+
+<button onclick="finalMessage()">
+
+One Last Tap ❤️
+
+</button>
+
+<div id="final" class="hidden fade">
+
+<div class="big">
+
+🤗
+
+</div>
+
+<p style="text-align:center;">
+
+I know this won't solve everything.
+
+</p>
+
+<p style="text-align:center;">
+
+But I wanted to make something instead of just saying "sorry" again.
+
+</p>
+
+<p style="text-align:center;">
+
+I'm still learning...
+
+and I'm happy to keep learning.
+
+</p>
+
+<p style="text-align:center;font-weight:bold;">
+
+Now...
+
+Can I officially request one smile? 😊
+
+</p>
+
+</div>
+
+</div>
+
+<div class="footer">
+
+Made with overthinking... and good intentions. 😄
+
+</div>
+
+</div>
+
+<script>
+
+function showSmile(){
+
+document.getElementById("smile").classList.remove("hidden");
+
+}
+
+function finalMessage(){
+
+document.getElementById("final").classList.remove("hidden");
+
+}
+
+</script>
+
+</body>
+</html>
